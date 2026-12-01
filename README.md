@@ -29,4 +29,4 @@ streamlit run app.py
 
 ## Research Limitations
 
-This simulation represents authentication policy decisions rather than implementing complete cryptographic protocols. Actual WebAuthn and mTLS verification, enterprise scalability, and the proposed 50 ms verification target require additional laboratory testing.
+This simulation represents authentication policy decisions rather than implementing complete cryptographic protocols. Actual WebAuthn and mTLS verification, enterprise scalability, and the 50 ms verification target require additional testing.
